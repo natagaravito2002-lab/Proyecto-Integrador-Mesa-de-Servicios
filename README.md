@@ -61,4 +61,4 @@ Al finalizar, la solicitud queda en estado CERRADA, el técnico vuelve a estar d
 
 8. Distribución de aportes
 
-El proyecto fue desarrollado de manera individual. La planificación, diseño, implementación, pruebas y documentación fueron realizados por la autora del trabajo.
+El proyecto fue desarrollado de manera individual.

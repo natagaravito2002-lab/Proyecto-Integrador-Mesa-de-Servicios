@@ -16,11 +16,11 @@ Sistema desarrollado en Java para gestionar solicitudes de soporte, registrar us
 El proyecto está organizado en los siguientes paquetes:
 
 - dominio: contiene las clases de usuarios, solicitudes, prioridades, estados e historial.
-- aplicacion: contiene la clase `MesaServicio`, encargada de administrar las operaciones del sistema.
+- aplicacion: contiene la clase MesaServicio, encargada de administrar las operaciones del sistema.
 - estrategias: contiene las interfaces y las estrategias de asignación y escalamiento.
 - excepciones: contiene las excepciones personalizadas del proyecto.
 
-Las pruebas unitarias se encuentran en la carpeta de pruebas del proyecto y están organizadas en las clases `MesaServicioTest`, `TecnicoTest`, `EstrategiasTest` y `SolicitudTest`.
+Las pruebas unitarias se encuentran en la carpeta de pruebas del proyecto y están organizadas en las clases MesaServicioTest, TecnicoTest, EstrategiasTest y SolicitudTest.
 
 4. Construcción del proyecto
 
@@ -28,7 +28,7 @@ Desde la terminal, ubicándose en la carpeta principal del proyecto, ejecutar:
 
 mvn clean package
 
-Este comando compila el proyecto y genera el archivo correspondiente en la carpeta `target`.
+Este comando compila el proyecto y genera el archivo correspondiente en la carpeta target.
 
 5. Ejecución de las pruebas
 
@@ -43,7 +43,7 @@ El proyecto cuenta con 16 pruebas unitarias implementadas con JUnit 5.
 Desde NetBeans:
 
 1. Abrir el proyecto Maven.
-2. Ubicar la clase `Main.java`.
+2. Ubicar la clase Main.java.
 3. Ejecutar el archivo para iniciar el programa.
 4. Revisar los resultados en la consola.
 
@@ -57,7 +57,7 @@ El programa principal utiliza datos de ejemplo para mostrar el funcionamiento de
 - Escalamiento de la solicitud.
 - Registro de la solución y cierre del caso.
 
-Al finalizar, la solicitud queda en estado `CERRADA`, el técnico vuelve a estar disponible y se registran cinco cambios en el historial.
+Al finalizar, la solicitud queda en estado CERRADA, el técnico vuelve a estar disponible y se registran cinco cambios en el historial.
 
 8. Distribución de aportes
 
